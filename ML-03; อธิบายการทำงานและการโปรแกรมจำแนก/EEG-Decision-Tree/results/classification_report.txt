@@ -1,0 +1,27 @@
+EEG Stress Classification - Decision Tree
+Rows used: 2000
+Training rows: 1600
+Testing rows: 400
+Accuracy: 0.3725
+
+Target class distribution:
+stress
+0    645
+1    656
+2    699
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.44      0.09      0.14       129
+           1       0.46      0.05      0.08       131
+           2       0.36      0.94      0.53       140
+
+    accuracy                           0.37       400
+   macro avg       0.42      0.36      0.25       400
+weighted avg       0.42      0.37      0.26       400
+
+Confusion matrix (rows=true, columns=predicted):
+[[ 11   6 112]
+ [  7   6 118]
+ [  7   1 132]]

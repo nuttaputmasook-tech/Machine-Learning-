@@ -1,0 +1,12 @@
+flowchart TD
+    A([Start]) --> B[Load EEG Dataset]
+    B --> C[Explore columns and data quality]
+    C --> D[Select features and target: stress]
+    D --> E[Handle missing values]
+    E --> F[Encode categorical features]
+    F --> G[Split data: 80% train / 20% test]
+    G --> H[Train Decision Tree]
+    H --> I[Predict test set]
+    I --> J[Calculate evaluation metrics]
+    J --> K[Save confusion matrix and tree plot]
+    K --> L([End])
